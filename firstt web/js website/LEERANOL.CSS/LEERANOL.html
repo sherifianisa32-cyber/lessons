@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LEERANOL - Experience luxury fine dining.">
+    <title>LEERANOL | Luxury Dining</title>
+
+    <!-- CSS CONNECTION -->
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="loader" id="loader">
+        <h1>LEERANOL</h1>
+        <span>THE ART OF FINE DINING</span>
+    </div>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">LEERANOL<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#reservation" class="nav-btn">RESERVE A TABLE</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content reveal">
+            <p class="gold-text">WELCOME TO LEERANOL</p>
+            <h1>Where Taste Meets <span>Elegance.</span></h1>
+            <p class="hero-description">
+                Discover an extraordinary dining experience
+                where every detail tells a story of luxury.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-gold">EXPLORE MENU</a>
+                <a href="#reservation" class="btn btn-outline">BOOK A TABLE</a>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">SCROLL TO DISCOVER ↓</div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+        <div class="about-image reveal">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1000" alt="Luxury restaurant dining">
+        </div>
+
+        <div class="about-content reveal">
+            <p class="gold-text">OUR STORY</p>
+            <h2>More Than Just <span>A Restaurant.</span></h2>
+            <p>
+                At LEERANOL, we believe that dining is an art.
+                Our passion for exceptional ingredients, elegant
+                presentation and unforgettable hospitality creates
+                a unique experience for every guest.
+            </p>
+            <p>
+                Every plate is carefully crafted. Every moment
+                is designed to be remembered.
+            </p>
+            <a href="#menu" class="text-link">DISCOVER OUR WORLD →</a>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu-section section" id="menu">
+        <div class="section-heading reveal">
+            <p class="gold-text">OUR SELECTION</p>
+            <h2>Signature <span>Menu</span></h2>
+            <p>Exceptional taste. Extraordinary experience.</p>
+        </div>
+
+        <div class="menu-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="starter">Starters</button>
+            <button class="filter-btn" data-filter="main">Main Course</button>
+            <button class="filter-btn" data-filter="dessert">Desserts</button>
+            <button class="filter-btn" data-filter="drink">Drinks</button>
+        </div>
+
+        <div class="menu-grid">
+
+            <article class="menu-card reveal" data-category="starter">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Gourmet salad">
+                <div class="menu-info">
+                    <h3>Golden Garden Salad</h3>
+                    <p>Fresh greens, parmesan, walnuts and signature dressing.</p>
+                    <span>€12.00</span>
+                </div>
+            </article>
+
+            <article class="menu-card reveal" data-category="starter">
+                <img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=700" alt="Cream soup">
+                <div class="menu-info">
+                    <h3>Velvet Mushroom Soup</h3>
+                    <p>Wild mushrooms, cream and aromatic herbs.</p>
+                    <span>€10.00</span>
+                </div>
+            </article>
+
+            <article class="menu-card reveal" data-category="main">
+                <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=700" alt="Steak">
+                <div class="menu-info">
+                    <h3>Royal Angus Steak</h3>
+                    <p>Premium grilled steak with truffle butter and vegetables.</p>
+                    <span>€38.00</span>
+                </div>
+            </article>
+
+            <article class="menu-card reveal" data-category="main">
+                <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=700" alt="Pasta">
+                <div class="menu-info">
+                    <h3>Truffle Signature Pasta</h3>
+                    <p>Fresh handmade pasta with black truffle cream.</p>
+                    <span>€24.00</span>
+                </div>
+            </article>
+
+            <article class="menu-card reveal" data-category="dessert">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700" alt="Chocolate cake">
+                <div class="menu-info">
+                    <h3>Chocolate Royal</h3>
+                    <p>Dark chocolate, silky mousse and golden accents.</p>
+                    <span>€14.00</span>
+                </div>
+            </article>
+
+            <article class="menu-card reveal" data-category="dessert">
+                <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=700" alt="Dessert">
+                <div class="menu-info">
+                    <h3>Vanilla Dream</h3>
+                    <p>Vanilla cream, fresh berries and crispy pastry.</p>
+                    <span>€12.00</span>
+                </div>
+            </article>
+
+            <article class="menu-card reveal" data-category="drink">
+                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=700" alt="Fresh drink">
+                <div class="menu-info">
+                    <h3>Golden Citrus</h3>
+                    <p>Fresh citrus, mint and sparkling water.</p>
+                    <span>€8.00</span>
+                </div>
+            </article>
+
+            <article class="menu-card reveal" data-category="drink">
+                <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=700" alt="Signature cocktail">
+                <div class="menu-info">
+                    <h3>Royal Signature</h3>
+                    <p>Our signature handcrafted beverage.</p>
+                    <span>€13.00</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section section" id="gallery">
+        <div class="section-heading reveal">
+            <p class="gold-text">THE ATMOSPHERE</p>
+            <h2>Our <span>Gallery</span></h2>
+        </div>
+
+        <div class="gallery-grid">
+            <img class="reveal" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900" alt="Restaurant interior">
+            <img class="reveal" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900" alt="Fine dining">
+            <img class="reveal" src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=900" alt="Fine cuisine">
+            <img class="reveal" src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=900" alt="Restaurant atmosphere">
+        </div>
+    </section>
+
+    <!-- RESERVATION -->
+    <section class="reservation section" id="reservation">
+        <div class="reservation-content reveal">
+            <p class="gold-text">YOUR EXPERIENCE AWAITS</p>
+            <h2>Reserve Your <span>Table.</span></h2>
+            <p>Make your evening unforgettable. Reserve your experience at LEERANOL.</p>
+
+            <form id="reservationForm">
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Your email" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">Date</label>
+                        <input type="date" id="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="time">Time</label>
+                        <input type="time" id="time" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="guests">Number of Guests</label>
+                    <select id="guests" required>
+                        <option value="">Select guests</option>
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5 Guests</option>
+                        <option value="6">6 Guests</option>
+                        <option value="7+">7+ Guests</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Special Requests</label>
+                    <textarea id="message" placeholder="Any special requests?"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-gold submit-btn">
+                    CONFIRM RESERVATION
+                </button>
+
+                <p id="formMessage" class="form-message" role="status"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+        <div class="section-heading reveal">
+            <p class="gold-text">GET IN TOUCH</p>
+            <h2>Contact <span>Us</span></h2>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-card reveal">
+                <h3>LOCATION</h3>
+                <p>Vushtrri, Kosovo</p>
+            </div>
+
+            <div class="contact-card reveal">
+                <h3>PHONE</h3>
+                <p>+383 00 000 000</p>
+            </div>
+
+            <div class="contact-card reveal">
+                <h3>EMAIL</h3>
+                <p>info@leeranol.com</p>
+            </div>
+
+            <div class="contact-card reveal">
+                <h3>OPENING HOURS</h3>
+                <p>Monday – Sunday</p>
+                <p>12:00 – 23:00</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="#home" class="footer-logo">LEERANOL<span>.</span></a>
+        <p>THE ART OF FINE DINING</p>
+
+        <div class="social-links">
+            <a href="https://instagram.com/" target="_blank" rel="noopener">INSTAGRAM</a>
+            <a href="https://facebook.com/" target="_blank" rel="noopener">FACEBOOK</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 LEERANOL. ALL RIGHTS RESERVED.
+        </p>
+    </footer>
+
+    <button id="backToTop" aria-label="Back to top">↑</button>
+
+    <!-- JAVASCRIPT CONNECTION -->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,385 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LEERANOL | Luxury Restaurant</title>
+
+    <!-- CSS CONNECTION -->
+    <link rel="stylesheet" href="./leeranol.css">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="header">
+    <nav class="navbar">
+
+        <a href="#home" class="logo">LEERANOL<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Open navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reservation">Reservation</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#reservation" class="nav-button">BOOK A TABLE</a>
+
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<main>
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <p class="subtitle">WELCOME TO LEERANOL</p>
+
+        <h1>
+            Discover The Art Of
+            <span>Fine Dining.</span>
+        </h1>
+
+        <p class="hero-description">
+            Experience exceptional flavors, elegant atmosphere
+            and unforgettable moments.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#menu" class="btn btn-primary">EXPLORE MENU</a>
+            <a href="#about" class="btn btn-outline">OUR STORY</a>
+        </div>
+    </div>
+
+    <div class="hero-bottom">
+        <span>EST. 2026</span>
+        <span>EXCELLENCE IN EVERY DETAIL</span>
+        <span>VUSHTRRI, KOSOVO</span>
+    </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about section" id="about">
+
+    <div class="about-image reveal">
+        <img
+            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1000"
+            alt="Elegant fine dining table"
+            loading="lazy">
+    </div>
+
+    <div class="about-content reveal">
+
+        <p class="subtitle">OUR PHILOSOPHY</p>
+
+        <h2>
+            More Than Food.
+            <span>An Experience.</span>
+        </h2>
+
+        <p>
+            Welcome to LEERANOL, where luxury meets passion.
+            We believe that every meal should be an unforgettable
+            experience.
+        </p>
+
+        <p>
+            Our chefs combine premium ingredients, creativity
+            and culinary excellence to bring you extraordinary dishes.
+        </p>
+
+        <a href="#reservation" class="btn btn-primary">
+            DISCOVER LEERANOL
+        </a>
+
+    </div>
+
+</section>
+
+<!-- MENU SECTION -->
+<section class="menu-section section" id="menu">
+
+    <div class="section-heading reveal">
+        <p class="subtitle">A TASTE OF ELEGANCE</p>
+        <h2>Our <span>Exclusive Menu</span></h2>
+        <p>Every plate is a masterpiece.</p>
+    </div>
+
+    <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="starter">Starters</button>
+        <button class="filter-btn" data-filter="main">Main Courses</button>
+        <button class="filter-btn" data-filter="dessert">Desserts</button>
+        <button class="filter-btn" data-filter="drink">Drinks</button>
+    </div>
+
+    <div class="menu-grid">
+
+        <article class="food-card reveal" data-category="main">
+            <div class="food-image">
+                <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=700" alt="Premium steak" loading="lazy">
+            </div>
+            <div class="food-info">
+                <div class="food-title">
+                    <h3>Premium Wagyu Steak</h3>
+                    <span>45€</span>
+                </div>
+                <p>Premium beef, fresh herbs and signature sauce.</p>
+            </div>
+        </article>
+
+        <article class="food-card reveal" data-category="main">
+            <div class="food-image">
+                <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=700" alt="Truffle pasta" loading="lazy">
+            </div>
+            <div class="food-info">
+                <div class="food-title">
+                    <h3>Truffle Pasta</h3>
+                    <span>24€</span>
+                </div>
+                <p>Fresh Italian pasta, black truffle and parmesan.</p>
+            </div>
+        </article>
+
+        <article class="food-card reveal" data-category="starter">
+            <div class="food-image">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=700" alt="Garden salad" loading="lazy">
+            </div>
+            <div class="food-info">
+                <div class="food-title">
+                    <h3>Royal Garden Salad</h3>
+                    <span>16€</span>
+                </div>
+                <p>Fresh vegetables, avocado and olive oil.</p>
+            </div>
+        </article>
+
+        <article class="food-card reveal" data-category="main">
+            <div class="food-image">
+                <img src="https://images.unsplash.com/photo-1559737558-2f5a35f4523b?w=700" alt="Seafood dish" loading="lazy">
+            </div>
+            <div class="food-info">
+                <div class="food-title">
+                    <h3>Seafood Risotto</h3>
+                    <span>29€</span>
+                </div>
+                <p>Fresh seafood with creamy Italian rice.</p>
+            </div>
+        </article>
+
+        <article class="food-card reveal" data-category="dessert">
+            <div class="food-image">
+                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=700" alt="Chocolate dessert" loading="lazy">
+            </div>
+            <div class="food-info">
+                <div class="food-title">
+                    <h3>Chocolate Fondant</h3>
+                    <span>12€</span>
+                </div>
+                <p>Warm chocolate cake with vanilla cream.</p>
+            </div>
+        </article>
+
+        <article class="food-card reveal" data-category="drink">
+            <div class="food-image">
+                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=700" alt="Signature drink" loading="lazy">
+            </div>
+            <div class="food-info">
+                <div class="food-title">
+                    <h3>Signature Mocktail</h3>
+                    <span>14€</span>
+                </div>
+                <p>Our exclusive refreshing house creation.</p>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- SPECIAL SECTION -->
+<section class="special-section">
+
+    <div class="special-content reveal">
+        <p class="subtitle">THE LEERANOL EXPERIENCE</p>
+
+        <h2>
+            Luxury Is In
+            <span>Every Detail.</span>
+        </h2>
+
+        <p>Come for the food. Stay for the experience.</p>
+
+        <a href="#reservation" class="btn btn-primary">
+            RESERVE YOUR TABLE
+        </a>
+    </div>
+
+</section>
+
+<!-- GALLERY -->
+<section class="gallery section" id="gallery">
+
+    <div class="section-heading reveal">
+        <p class="subtitle">OUR WORLD</p>
+        <h2>Moments At <span>LEERANOL</span></h2>
+    </div>
+
+    <div class="gallery-grid reveal">
+
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800" alt="Restaurant interior" loading="lazy">
+
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800" alt="Luxury dining" loading="lazy">
+
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800" alt="Elegant restaurant" loading="lazy">
+
+        <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=800" alt="Gourmet food" loading="lazy">
+
+    </div>
+
+</section>
+
+<!-- RESERVATION -->
+<section class="reservation section" id="reservation">
+
+    <div class="section-heading reveal">
+        <p class="subtitle">YOUR TABLE AWAITS</p>
+        <h2>Make A <span>Reservation</span></h2>
+        <p>Complete the form to request your table.</p>
+    </div>
+
+    <form class="reservation-form reveal" id="reservationForm">
+
+        <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Your name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Your email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="+383..." required>
+        </div>
+
+        <div class="form-group">
+            <label for="guests">Number Of Guests</label>
+            <select id="guests" required>
+                <option value="">Choose guests</option>
+                <option value="1">1 Person</option>
+                <option value="2">2 People</option>
+                <option value="3">3 People</option>
+                <option value="4">4 People</option>
+                <option value="5">5 People</option>
+                <option value="6">6 People</option>
+                <option value="7">7+ People</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="date">Reservation Date</label>
+            <input type="date" id="date" required>
+        </div>
+
+        <div class="form-group">
+            <label for="time">Reservation Time</label>
+            <select id="time" required>
+                <option value="">Choose time</option>
+                <option value="12:00">12:00</option>
+                <option value="14:00">14:00</option>
+                <option value="16:00">16:00</option>
+                <option value="18:00">18:00</option>
+                <option value="20:00">20:00</option>
+                <option value="21:00">21:00</option>
+            </select>
+        </div>
+
+        <div class="form-group full-width">
+            <label for="message">Special Requests</label>
+            <textarea id="message" placeholder="Write your requests here..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary submit-btn">
+            CONFIRM RESERVATION
+        </button>
+
+        <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+
+    </form>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact section" id="contact">
+
+    <div class="section-heading">
+        <p class="subtitle">WE WOULD LOVE TO SEE YOU</p>
+        <h2>Contact <span>Us</span></h2>
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="contact-card">
+            <span class="contact-icon">⌖</span>
+            <h3>Our Location</h3>
+            <p>Vushtrri, Kosovo</p>
+        </div>
+
+        <div class="contact-card">
+            <span class="contact-icon">◷</span>
+            <h3>Opening Hours</h3>
+            <p>Monday - Sunday</p>
+            <p>12:00 - 23:00</p>
+        </div>
+
+        <div class="contact-card">
+            <span class="contact-icon">✉</span>
+            <h3>Get In Touch</h3>
+            <p>info@leeranol.com</p>
+            <p>+383 44 000 000</p>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <a href="#home" class="logo">LEERANOL<span>.</span></a>
+
+    <p>Luxury Dining. Extraordinary Moments.</p>
+
+    <p class="copyright">
+        © <span id="year"></span> LEERANOL. All Rights Reserved.
+    </p>
+
+</footer>
+
+<!-- JAVASCRIPT CONNECTION -->
+<script src="./leeranol.js"></script>
+
+</body>
+</html>
